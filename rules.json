@@ -1,0 +1,6 @@
+[
+  {"id": "1", "host": "db-prod-01", "type": "utilization_pct", "threshold_pct": 85, "hysteresis_pct": 3},
+  {"id": "2", "host": "app-node-02", "type": "daily_growth_gb", "min_delta_gb": 40, "streak_days": 2},
+  {"id": "3", "host": "db-prod-01", "type": "days_to_full", "lookback_days": 4, "max_days_left": 5},
+  {"id": "4", "host": "app-node-02", "type": "inode_divergence", "min_gap_pct": 25}
+]
